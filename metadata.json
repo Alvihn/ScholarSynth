@@ -1,0 +1,5 @@
+{
+  "name": "ScholarSynth",
+  "description": "ScholarSynth turns your private documents into a searchable knowledge base. Get grounded, verifiable answers with citations, just like talking to a research assistant. Features include a context menu for file actions, a dark mode toggle, and an interactive tutorial for new users.",
+  "requestFramePermissions": []
+}
